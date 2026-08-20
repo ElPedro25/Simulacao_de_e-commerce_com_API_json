@@ -1,0 +1,17 @@
+{
+    "name": "Galinha Pintadinha 2",
+    "style": "For Kids",
+    "price": "R$20.00",
+    "image": "<img src='img/galinha_pintadinha.jpg' width='100px'>",
+
+    "name2": "Ralsei plushie",
+    "style2": "For Kids",
+    "price2": "R$200.00",
+    "image2": "<img src='img/Ralsei.jpg' width='100px'>",
+
+    "name3": "Piano",
+    "style3": "Musical",
+    "price3": "R$870.00",
+    "image3": "<img src='img/piano.jpg' width='100px'>"
+
+}
